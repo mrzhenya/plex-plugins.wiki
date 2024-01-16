@@ -16,4 +16,4 @@ Read more:
 
 # [Installation](https://github.com/mrzhenya/plex-plugins/wiki/Installation)
 # [Media file organization and naming]()
-# [Info Files]()
+# [Info Files](https://github.com/mrzhenya/plex-plugins/wiki/Info-Files)
