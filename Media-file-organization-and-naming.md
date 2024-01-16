@@ -43,7 +43,7 @@ default Local Media Assets agent; whereas our agent is responsible for parsing t
 `.info` files, which are assumed to be named and located as in the example above.
 
 To learn more about the format of the `.info` files, read the
-[Info Files](#info-files) section.
+[Info Files](https://github.com/mrzhenya/plex-plugins/wiki/Info-Files) page.
 
 ### Personal Movies
 
