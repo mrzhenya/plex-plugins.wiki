@@ -15,5 +15,5 @@ Organizing your family or personal media files in Plex is a great use case for t
 Read more:
 
 # [Installation](https://github.com/mrzhenya/plex-plugins/wiki/Installation)
-# [Media file organization and naming]()
+# [Media file organization and naming](https://github.com/mrzhenya/plex-plugins/wiki/Media-file-organization-and-naming)
 # [Info Files](https://github.com/mrzhenya/plex-plugins/wiki/Info-Files)
