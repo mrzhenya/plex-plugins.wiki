@@ -1,7 +1,3 @@
-Welcome to the # Plex Local Metadata Files plugin wiki.
-
-# Installation
-
 A recent version of plugin could be found in the
 [release](https://github.com/mrzhenya/plex-plugins/tree/master/localmetadata/release)
 folder or could be assembled by running the `dist` ant target in the projects
